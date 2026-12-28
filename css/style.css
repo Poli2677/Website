@@ -1,0 +1,115 @@
+body {
+  margin: 20px;
+}
+table,
+th,
+td {
+  border: 2px solid black;
+  border-collapse: collapse;
+  background-color: gold;
+  width: 999px;
+}
+.WTF {
+  list-style-type: square;
+}
+body {
+  background-image: url(../img/abstract-background-with-a-flowing-peachy-cream-texture-free-vector.jpg);
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  background-position: center center; 
+}
+.Котэ {
+  width: 30%;
+  height: 30%;
+  position: relative;
+  float: right;
+  margin-right: 10rem;  
+}
+.menu {
+  width: 70%;
+  box-shadow: 5px 5px 5px black;
+  border-radius: 40px;
+}
+.теньshadow {
+  text-shadow: 3px 3px 5px blueviolet;
+}
+/* кнопочки меню*/
+.ya_neznau {
+  background-color: darkred;
+  justify-content: center;
+  display: flex;
+}
+.СпящийКирилл {
+  background-color: darkred;
+  color: white;
+  text-decoration: none;
+  padding: 1rem;
+}
+.СпящийКирилл:hover {
+  background-color: rgb(177, 51, 51);
+}
+.центр {
+  display: flex;
+  justify-content: center;
+}
+/* Адоптация под телефон */
+@media (max-width: 768px){
+.СпящийКирилл {
+  padding: 1rem;
+}
+.menu {
+  width: 760px;
+  box-shadow: 5px 5px 5px black;
+  border-radius: 40px;
+  margin: 20px;
+}
+.ya_neznau {
+  font-size: 35px;
+}
+body {
+  font-size: 40px;
+}
+}
+/* index2 */
+.ya_neznau2 {
+  background-color: darkred;
+  justify-content: center;
+  display: flex;
+}
+.центр2 {
+  display: flex;
+  justify-content: center;
+  background-color: rgba(165, 42, 42, 0.7);
+}
+.menu2 {
+  width: 50%;
+  border-radius: 30px;
+}
+.downbox {
+  background-color: darkred;
+  display: flex;
+  justify-content: center;
+  padding: 25px 30px 10px;
+}
+.img2 {
+  padding-left: 25px;
+  padding-right: 25px;
+  width: 150px;
+  height: 150px; 
+  border-radius: 100%;
+}
+.work {
+  text-shadow: 2px 2px 2px black;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+}
+.forboxy {
+  display: grid;
+  grid-template-rows: auto;
+}
+.boxy {
+  padding: 10px;
+  border-radius: 20px;
+  background-color: rgb(63, 168, 31);
+}

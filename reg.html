@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Регистрация и вход в личный кабинет — доставка еды FoodExpress</title>
+    <meta
+      name="description"
+      content="Регистрация и вход в личный кабинет службы доставки еды FoodExpress. Оформляйте заказы пиццы, суши и бургеров быстрее, отслеживайте доставку и копите бонусы!"/>
+    <meta
+      name="keywords"
+      content="регистрация FoodExpress, вход в личный кабинет, заказать еду онлайн"/>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Шапка сайта -->
+    <header>
+      <div class="logo"><strong>FoodExpress</strong></div>
+      <nav>
+        <a href="index.html" class="СпящийКирилл">Главная</a>
+        <a href="menu.html" class="СпящийКирилл">Меню</a>
+        <a href="contacts.html" class="СпящийКирилл">Контакты</a>
+        <a href="reg.html" class="СпящийКирилл">Вход</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Регистрация и вход в личный кабинет FoodExpress</h1>
+      <section>
+        <h2>Создайте аккаунт для быстрого заказа еды</h2>
+        <!-- Регистрация -->
+        <form>
+          <input
+            type="email"
+            placeholder="Электронная почта (необязательно)"
+          /><br />
+          <input
+            type="tel"
+            pattern="^[ 0-9]+$"
+            placeholder="Телефон"
+            required
+            autofocus
+          /><br />
+          <input
+            type="password"
+            minlength="8"
+            placeholder="Пароль"
+            required
+          /><br />
+          <input
+            type="password"
+            minlength="8"
+            placeholder="Подтвердите пароль"
+            required
+          /><br />
+          <br />
+          <label for="check1">
+            <input id="check1" type="checkbox" required />Я соглашаюсь с
+            <a href="#">пользовательским соглашением</a>
+          </label>
+          <br />
+          <input type="submit" value="Зарегистрироваться" />
+        </form>
+      </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+      <p>© 2023 FoodExpress. Все права защищены.</p>
+      <p>Телефон: +7 (999) 123-45-67</p>
+    </footer>
+  </body>
+</html>
